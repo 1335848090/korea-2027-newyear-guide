@@ -61,13 +61,20 @@ input,select,textarea{display:block;margin:.2em 0 .48em;padding:.56em;border:1px
 .quotes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5em;padding:.55em .8em;margin-top:.33em;background:#edf6f7}.quotes small{display:block;color:#516478}.quotes a{font-weight:700}.quotes+.ref{margin:.25em 0 .85em}.compare h3{margin:.75em 0 .4em}.compare h3+.ref{margin-bottom:.7em}
 #filter .calculator{margin-top:1em}#filter .calculator h3{margin-top:.1em}#applyStay{margin-top:.8em}
 @media screen and (max-width:580px){.quotes{grid-template-columns:1fr 1fr}}
+.stay{border-bottom:1px solid var(--line);padding:1em 0}
+.stayhead,.rentlinks{display:flex;gap:.36em .72em;align-items:center;justify-content:space-between}
+.stayhead{font-size:1.12em;line-height:1.45}.stayhead strong{color:var(--sun);font-size:1.25em;white-space:nowrap}
+.loc span{white-space:nowrap}.loc,.terms{font-size:.9em;line-height:1.6;color:#465d6e}.loc{margin:.26em 0 .48em}.terms{margin-top:.32em}
+.stay button,.rentlinks button{font-size:.87em;padding:.5em .85em}.stay button{margin-top:.65em}
+.rentlinks{background:#edf6f7;padding:.72em .86em;font-size:.92em;flex-wrap:wrap}
+@media print{#rent,#near,#platform{font-size:13.6px;line-height:1.55}.stay{padding:.64em 0}#near .stay{padding:.48em 0}.stay .loc,.stay .terms{margin:.16em 0;font-size:.93em}.rentals .row{padding:.47em 0}.rentals .ref{line-height:1.5}}
 footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 @media screen and (max-width:700px){body{font-size:15.5px}main{margin:0}section.page{padding:24px 18px 32px;margin-top:10px}#home{margin-top:0}.row{grid-template-columns:1fr;gap:.25em}nav a{padding:13px 12px}.actions{gap:1.05em;font-size:.91em}.folio{font-size:.8em}h1{font-size:clamp(27px,7.9vw,38px)}h2{font-size:clamp(23px,6.5vw,30px)}.calculator{padding:1em}.fields{gap:.4em .77em}select{font-size:.94em}input{font-size:16px}h3{font-size:1.15em}}
 @media screen and (max-width:355px){.actions{font-size:12px}.actions button{padding:.65em}.calculator{font-size:.88em}.folio{font-size:.73em}}
 @page{size:180mm 252mm;margin:11mm 12mm 13mm}
 @media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:14.3px;line-height:1.67;background:white}nav,.web,footer{display:none!important}main{width:auto}section.page{padding:0;margin:0;break-before:page}section.page:first-child{break-before:auto}h1{font-size:38px}h2{font-size:30px}h3{margin:.94em 0 .22em}aside{padding:.72em .95em}.row{padding:.53em 0}.lead,.why{margin-bottom:.62em}.folio{border-bottom:1px solid #ccdade;padding-bottom:6px}.ref{font-size:.88em}.bill{padding:1em}.paper-route{font-size:15.1px;line-height:1.66}.paper-route .row{padding:.43em 0}.paper-route aside{margin-top:.68em}.paper-route h3{margin:.77em 0 .22em}#home{font-size:13.6px}#food,#bath{font-size:13.65px}#area,#compare,#filter,#apart{font-size:13.1px;line-height:1.57}#area svg{max-width:480px;margin:auto}#area .row{padding:.43em 0}#compare .ref{line-height:1.44;font-size:.91em}#compare .quotes{padding:.28em .8em;line-height:1.42}#compare .quotes+.ref{margin:.25em 0 .52em}#compare h3{margin-top:.59em}#compare aside{margin-top:.65em}}
 </style>
-</head><body><nav><div><a href="#home">总览</a><a href="#arrival">凌晨</a><a href="#sleep">过夜</a><a href="#hotel">三床房</a><a href="#area">住哪片</a><a href="#filter">自选房</a><a href="#compare">四平台</a><a href="#apart">民宿</a><a href="#bath">汤泉</a><a href="#choose">选路线</a><a href="#day2">1/2</a><a href="#day3">1/3</a><a href="#day4">1/4</a><a href="#food">菜单</a><a href="#photos">拍照</a><a href="#budget">算账</a><a href="#pack">出发前</a></div></nav><main>
+</head><body><nav><div><a href="#home">总览</a><a href="#rent">¥500 选房</a><a href="#near">近站备选</a><a href="#platform">途家木鸟</a><a href="#arrival">凌晨</a><a href="#sleep">过夜</a><a href="#hotel">三床房</a><a href="#area">住哪片</a><a href="#filter">自选房</a><a href="#compare">四平台</a><a href="#apart">民宿</a><a href="#bath">汤泉</a><a href="#choose">选路线</a><a href="#day2">1/2</a><a href="#day3">1/3</a><a href="#day4">1/4</a><a href="#food">菜单</a><a href="#photos">拍照</a><a href="#budget">算账</a><a href="#pack">出发前</a></div></nav><main>
 <section class="page" id="home"><div class="folio"><b>上海浦东　⇄　重庆江北</b><span>2027 年 1 月 1–5 日</span></div>
 <h1>重庆，三天两江夜色</h1><p class="lead">周五深夜出发，周六睡饱再玩。周一请一天假，周二凌晨回到上海。</p><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="重庆两江夜景，跨江大桥、灯火与穿城列车" viewBox="0 0 840 298">
  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#182444"/><stop offset=".52" stop-color="#915579"/><stop offset=".95" stop-color="#FFAC70"/></linearGradient>
@@ -87,10 +94,10 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
  <path d="M565 235h58l-8 8h-40Z" fill="#152943"/><path d="M571 232h47m-39-6h33" stroke="#ffd77d" stroke-width="4"/>
  <path fill="#0b1c36" d="M670 298l170-70v70Z"/><path d="M795 214v58m-17-58h34" stroke="#192a45" stroke-width="4"/><circle cx="780" cy="220" r="5" fill="#ffcd77"/><circle cx="810" cy="220" r="5" fill="#ffcd77"/></svg>
 
-<div class="actions web"><button id="share">复制攻略链接</button><a href="share.png" target="_blank">微信分享图</a><a href="guide.pdf" target="_blank">离线 PDF</a></div>
+<div class="actions web"><button id="share">复制攻略链接</button><a href="share.png" target="_blank">微信分享图</a><a href="guide.pdf?v=3" target="_blank">离线 PDF</a></div>
 <div id="notice" role="status"></div><textarea id="fallback" hidden readonly></textarea>
 <div class="web"><details id="wx">
-<summary>查看重庆逐日天气</summary><div id="forecast">正在检查预报…</div><div class="ref">天气来自 <a href="https://open-meteo.com/">Open-Meteo</a>，远期预报会变。无人机和景区是否开放看当天公告。</div></details></div><div class="web" style="margin-top:1em"><a href="#choose">切换三天路线</a>　<a href="#compare">四平台比价</a>　<a href="#area">选地段</a>　<a href="#apart">民宿</a>　<a href="#budget">算预算</a></div>
+<summary>查看重庆逐日天气</summary><div id="forecast">正在检查预报…</div><div class="ref">天气来自 <a href="https://open-meteo.com/">Open-Meteo</a>，远期预报会变。无人机和景区是否开放看当天公告。</div></details></div><div class="web" style="margin-top:1em"><a href="#choose">切换三天路线</a>　<a href="#compare">四平台比价</a>　<a href="#area">选地段</a>　<a href="#rent">两晚 ¥500 选房</a>　<a href="#budget">算预算</a></div>
 <h3>第一次来，选 A 线</h3><div class="rows">
 <div class="row"><b>1/2　周六</b><div>02:05 到江北 T3 → 住机场三床房 → 午后去龙门浩、下浩里 → 长嘉汇看两江和 <b>20:30 无人机</b>。</div></div>
 
@@ -98,7 +105,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 
 <div class="row"><b>1/4　周一</b><div>鹅岭二厂 → 三层马路下行 → 李子坝看轻轨穿楼 → 吃碗小面、取行李。<b>18:00 离开市区</b>。</div></div>
 </div>
-<aside><b>先锁好三张床。</b>麦子首晚 ¥130，艾希后两晚 ¥272，合计 ¥402 / 间，平均每人三晚 ¥134。提前确认 T3 凌晨能否免费接三人，部分平台接机礼包仅限两人。按公开预算示例，机票加住宿、餐饮和当地交通约 ¥1,694 / 人。</aside><div class="ref"><a href="https://1335848090.github.io/korea-2027-newyear-guide/chongqing/" target="_blank" rel="noreferrer noopener">打开在线版</a>　·　房价与机票比价采于 2026/12/26 凌晨。路线时间为建议，场次、天气和库存以当天为准。点下划线查地图或来源。</div>
+<aside><b>先锁好三张床。</b>麦子首晚 ¥130，艾希后两晚 ¥272，合计 ¥402 / 间，平均每人三晚 ¥134。提前确认 T3 凌晨能否免费接三人，部分平台接机礼包仅限两人。按公开预算示例，机票加住宿、餐饮和当地交通约 ¥1,694 / 人。</aside><div class="ref"><a href="https://1335848090.github.io/korea-2027-newyear-guide/chongqing/" target="_blank" rel="noreferrer noopener">打开在线版</a>　·　<a href="#rent">民宿选房</a>见第 27–29 页。房价与机票比价采于 2026/12/26 凌晨。路线时间为建议，场次、天气和库存以当天为准。点下划线查地图或来源。</div>
 </section>
 
 <section id="arrival" class="page ">
@@ -220,25 +227,80 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 
 <section id="apart" class="page ">
  <div class="folio"><b>重庆　/　元旦三人行</b><span>民宿　08</span></div>
- <h2>想分房睡，民宿值得考虑</h2><p class="lead">凌晨第一晚仍建议有前台的机场酒店。白天去市区入住再换民宿，钥匙、门禁和寄存更好处理。</p>
+ <h2>想分房睡，怎么选民宿</h2><p class="lead">凌晨第一晚仍建议有前台的机场酒店。白天去市区入住再换民宿，钥匙、门禁和寄存更好处理。</p>
 
-<h3>三个人各一间，优先看小什字</h3>
-<p><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=128542618&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">重庆云梦泽江景民宿 · 江景投影三室二厅二卫一厨家庭套房</a>，<a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E4%BA%91%E6%A2%A6%E6%B3%BD%E6%B1%9F%E6%99%AF%E6%B0%91%E5%AE%BF+%E8%A7%A3%E6%94%BE%E7%A2%91%E6%B4%AA%E5%B4%96%E6%B4%9E%E5%BA%97&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">道门口 18 号附 1 号金禾丽都</a>，小什字站附近。携程预览两晚 <b>¥765</b>，整套三人平均 ¥255 / 人。比艾希多 ¥493 / 组、约 ¥164 / 人。</p><div class="rows">
-<div class="row"><b>房间</b><div>23 层、108㎡。1 张双人床、2 张大床，两间卫生间。携程写明可吸烟、有电梯、免费行李寄存、不收押金。整租和三间各一床请向房东再次确认。</div></div>
+<h3>市区两晚，先选你们最在意的事</h3><div class="rows">
+<div class="row"><b>通勤省心</b><div><b>威尔汀 ¥350</b>。较场口步行约 7 分钟，三人加首晚麦子共 ¥480，每人三晚 ¥160。比住艾希每人多 ¥26。先确认两间卧室能否分成一床和两床。</div></div>
 
-<div class="row"><b>入住</b><div>14:00 后密码入住，1/4 12:00 前退。1/2 中午 12:00 前可免费取消。预订后提前电话联系，确认能否 1/2 13:00 先放包、1/4 17:30 取箱。</div></div>
+<div class="row"><b>各住一间</b><div><b>白象江景 ¥394</b>。三间各一张实体床，连首晚每人约 ¥175。滨江路往小什字走约 23 分钟，带箱子适合打车。</div></div>
 
-<div class="row"><b>注意</b><div>携程政策写明不允许做饭，即便房名带厨房。不同平台的同楼套房可能不同，房型页面写“或”时，先让房东逐间确认床和卫生间。</div></div>
+<div class="row"><b>省下房费</b><div><b>马丁的早晨 ¥318</b>，两室三床。能合住一间就选艾希 ¥272。要睡在卧室且能接受临江门，桉桔雅境 ¥437 也合适。</div></div>
+
+<div class="row"><b>靠小什字</b><div><b>途家山城小苑</b>，步行约 6 分钟，整套价待核。携程蒲公英 ¥510，超预算 ¥10，第三人需睡客厅榻榻米。</div></div>
 </div>
-<h3>想把两晚控制在 ¥500 以内</h3><ul>
-<li><a href="http://dpurl.cn/8aBpGSLz" target="_blank" rel="noreferrer noopener">美团 · 栖山里民宿</a>　较场口中兴路熊猫公馆，平台文字提到约 78㎡、三张床、步行约 700 米、两晚约 ¥476。卡片仅有全店起价，卧室数在描述中不一致，可能有床放在客厅。先问清后再比。</li>
-<li><a href="https://www.muniao.com/room/2098239.html" target="_blank" rel="noreferrer noopener">木鸟 · 金禾丽都三室两卫</a>　2 张双人床和 1 张单人床，备选房源。未核元旦价，留意评论、押金和取消条件。</li>
-<li><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=134797574&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">愉见美宿 · 七星岗</a>　近轨道，搜索时看到 ¥227 / 晚的两卧两张大床，三人若要求各睡一床，不选这档。</li></ul>
-<aside>问房东：“1 月 2 日到 4 日三位成人，整套独享吗？每间卧室各几张床？是否另收清洁或加人费？有没有电梯、夜间门禁，能否退房寄存到 17:30？请发从地铁口到大堂的步行视频。”</aside>
+<aside><b>两晚 ¥500 内有 5 家、7 个房型。</b> <a href="#rent">四个首选</a>　<a href="#near">更多房型和床位</a>　<a href="#platform">途家与木鸟</a>。离线版翻到第 27–29 页。</aside>
+<h3>预算放宽，想要小什字三室两卫</h3>
+<p><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=128542618&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">云梦泽江景民宿 · 江景投影三室二厅二卫一厨家庭套房</a>，<a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E4%BA%91%E6%A2%A6%E6%B3%BD%E6%B1%9F%E6%99%AF%E6%B0%91%E5%AE%BF+%E8%A7%A3%E6%94%BE%E7%A2%91%E6%B4%AA%E5%B4%96%E6%B4%9E%E5%BA%97&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">道门口 18 号附 1 号金禾丽都</a>。携程两晚 ¥765。23 层、108㎡、免押。确认三间各一床，房名带厨房但政策不允许做饭。1/2 12:00 前免费取消。</p><div class="ref"><a href="http://dpurl.cn/8aBpGSLz" target="_blank" rel="noreferrer noopener">美团 · 栖山里民宿</a> 约 ¥476，较场口中兴路熊猫公馆。平台描述的卧室数不一致，未计入已核两室。美团另搜小什字未找到符合条件的两室总价。</div>
+<h3>订前发给房东确认</h3>
+<p>“1 月 2 日住、4 日退，3 位成人。整套独享吗？两间或三间卧室各有几张床？能发实拍吗？有清洁费、加人费或押金吗？从地铁到楼门有长台阶吗？有电梯吗？能否 2 日 13:00 先放包，4 日退房后免费寄存到 17:30？”</p>
+</section>
+
+<section id="rent" class="page rentals">
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>¥500 选房　09</span></div>
+ <h2>500 元住两晚，三个人怎么选</h2><p class="lead">2027 年 1 月 2 日住、4 日退，3 位成人合住一套。以下是两晚整组房费，首夜机场另计。重视地铁选威尔汀，想各住一间选白象三室。</p>
+ <div class="web rentlinks"><a href="#near">更多房型</a><a href="#platform">途家 / 木鸟</a><a href="#apart">怎么选</a><button id="copyRent" type="button">复制选房链接</button></div><div id="rentTip" role="status" class="web"></div><textarea id="rentBack" class="web" readonly hidden></textarea>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=19614433&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">威尔汀民宿 · 较场口近站</a></b><strong>¥350</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E4%B8%AD%E5%85%B4%E8%B7%AF228%E5%8F%B7%E7%BE%8E%E4%B8%BD%E4%B9%8B%E5%86%A0&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">中兴路 228 号美丽之冠</a> · <a href="https://m.tujia.com/detail/48358804.htm" target="_blank" rel="noreferrer noopener">较场口步行约 7 分钟</a>　·　<span>约 ¥117 / 人</span></div>
+<p><b>两室一厅城市三床房</b>，带冰箱、洗衣机。76㎡，1 大床、2 双人床。先问三张床怎么分房，可吸烟。去十八梯、李子坝方便。</p><div class="terms">14 时入住，13 时退。押金 ¥100 可退，1/2 18:00 前免费取消。</div><button class="web" type="button" data-rent="350" aria-label="把威尔汀民宿 · 较场口近站两晚 ¥350 计入预算">按 ¥350 算预算</button></article>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=92357733&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">马丁的早晨 · 最省房费</a></b><strong>¥318</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E9%A1%BA%E5%9F%8E%E8%A1%9739%E5%8F%B7%E9%92%BB%E7%9F%B3%E6%98%9F%E5%BA%A7%E5%95%86%E5%8A%A1%E5%A4%A7%E5%8E%A6&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">顺城街 39 号钻石星座</a> · <a href="https://m.tujia.com/detail/56480236.htm" target="_blank" rel="noreferrer noopener">较场口步行约 12 分钟</a>　·　<span>约 ¥106 / 人</span></div>
+<p><b>新中式｜江景两室三床房</b>，68㎡，1 双人床、2 单人床，禁烟。展开其余房型找全名，床位分布待确认。较威尔汀省 ¥32。</p><div class="terms">14 时入住，12 时退。密码入住，免押，仅接待持大陆居民身份证的客人。12/30 23:59 前免费取消。</div><button class="web" type="button" data-rent="318" aria-label="把马丁的早晨 · 最省房费两晚 ¥318 计入预算">按 ¥318 算预算</button></article>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=127942803&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">白象江景 · 一人一间</a></b><strong>¥394</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E5%A4%A7%E5%94%90%E8%AF%BA%E4%BA%9A%E6%9C%8D%E5%8A%A1%E5%85%AC%E5%AF%931%E6%A0%8B&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">长江滨江路 136 号大唐诺亚</a> · <a href="https://m.tujia.com/detail/79113775.htm" target="_blank" rel="noreferrer noopener">小什字步行约 23 分钟</a>　·　<span>约 ¥131 / 人</span></div>
+<p><b>轻奢江景三室三床机麻影音房</b>，80㎡，29 楼。三间卧室各一床，宽 1.5、1.5、1.2 米。客厅沙发不用睡。可吸烟。</p><div class="terms">提前一天联系，14 时入住，12 时退。押金 ¥100 可退，1/2 12:00 前免费取消。</div><button class="web" type="button" data-rent="394" aria-label="把白象江景 · 一人一间两晚 ¥394 计入预算">按 ¥394 算预算</button></article>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=127942803&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">白象江景 · 两室三床</a></b><strong>¥354</strong></div><div class="loc">同栋大唐诺亚 · 到小什字较远　·　<span>约 ¥118 / 人</span></div>
+<p><b>豪华江景两室三床房</b>，64㎡。一间 1.5 米床，另一间两张 1.2 米床。适合一人单住、两人分床。加 ¥40 可换上面三室。</p><div class="terms">入住、押金与取消期限同上。住这栋可另留 ¥60–100 打车，三室加 ¥100 共 ¥494。</div><button class="web" type="button" data-rent="354" aria-label="把白象江景 · 两室三床两晚 ¥354 计入预算">按 ¥354 算预算</button></article><div class="ref">2026/12/26 凌晨携程填写页，未下单。点店名复查，步行参考途家同店或同栋。房费含当时可用优惠，不计可退押金和额外车费。四款均标免费寄存，先问能否退房后寄到 17:30。确认整套独享、三人费用和清洁费后再订。</div>
+</section>
+
+<section id="near" class="page rentals">
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>近站备选　10</span></div>
+ <h2>第三张床放在哪里</h2><p class="lead">1 月 2–4 日携程预览总额。三人都想睡卧室，可选桉桔或白象。</p>
+
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=23738055&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">梦露苑公寓 · 靠近较场口</a></b><strong>¥478</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E6%97%A5%E6%9C%88%E5%85%89%E4%B8%AD%E5%BF%83%E5%B9%BF%E5%9C%BA2%E6%A0%8B&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">民权路 88 号日月光 2 栋</a> · 较场口站约 300 米　·　<span>约 ¥159 / 人</span></div>
+<p><b>温馨亲子三床家庭套房</b>，86–92㎡。两卧分别是 1.82 米大床和 1.4 米榻榻米，第三张 1.82 米大床在客厅。24 小时前台。</p><div class="terms">提前一天联系，12 时入住和退房。免押，12/28 18:00 前免费取消。</div><button class="web" type="button" data-rent="478" aria-label="把梦露苑公寓 · 靠近较场口两晚 ¥478 计入预算">按 ¥478 算预算</button></article>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=120230858&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">桉桔民宿 · 雅境两室</a></b><strong>¥437</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E4%B8%B4%E6%B1%9F%E9%97%A8%E6%96%87%E5%8D%8E%E5%A4%A7%E5%8E%A6C%E6%A0%8B&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">文华大厦 C 栋</a> · <a href="https://m.tujia.com/detail/71632759.htm" target="_blank" rel="noreferrer noopener">临江门步行约 10 分钟</a>　·　<span>约 ¥146 / 人</span></div>
+<p><b>雅境两室三床房</b>，69㎡，6 楼。一间为 1 张 1.51 米床，另一间为 2 张 1.81 米床。三人都能睡卧室。可吸烟。</p><div class="terms">提前联系取密码，14 时入住，12 时退。免押，1/2 23:59 前免费取消。</div><button class="web" type="button" data-rent="437" aria-label="把桉桔民宿 · 雅境两室两晚 ¥437 计入预算">按 ¥437 算预算</button></article>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=120230858&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">桉桔民宿 · 臻奢两室</a></b><strong>¥484</strong></div><div class="loc">同店文华大厦 C 栋 · 临江门　·　<span>约 ¥161 / 人</span></div>
+<p><b>臻奢两室套房</b>，70–85㎡，5 楼。一间 2 张 1.81 米床，另一间 1 张 1.8 米床。多花 ¥47，单住的人也有宽床。</p><div class="terms">可吸烟，入住、押金与取消期限同雅境。</div><button class="web" type="button" data-rent="484" aria-label="把桉桔民宿 · 臻奢两室两晚 ¥484 计入预算">按 ¥484 算预算</button></article>
+<h3>离站近，愿意多花几元才看</h3>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=114370761&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">蒲公英 · 小什字站旁</a></b><strong>¥510</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E6%B0%91%E6%97%8F%E8%B7%AF18%E5%8F%B7%E6%96%B0%E9%87%8D%E5%BA%86%E5%85%AC%E5%AF%93&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">民族路 18 号新重庆公寓</a> · 超 ¥10　·　<span>约 ¥170 / 人</span></div>
+<p><b>寻隐｜原木城景精致三床房</b>，70㎡。两卧各 1 张 1.51 米床，客厅 1.35 米榻榻米。可吸烟。</p><div class="terms">14 时入住，12 时退。押金 ¥100 现金，12/30 12:00 前免费取消。</div><button class="web" type="button" data-rent="510" aria-label="把蒲公英 · 小什字站旁两晚 ¥510 计入预算">按 ¥510 算预算</button></article>
+<article class="stay"><div class="stayhead"><b><a href="https://hotels.ctrip.com/hotels/detail/?hotelId=111408447&amp;checkIn=2027-01-02&amp;checkOut=2027-01-04&amp;adult=3" target="_blank" rel="noreferrer noopener">半山半水 · 较场口约 180 米</a></b><strong>¥502</strong></div><div class="loc"><a href="https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E6%B0%91%E7%94%9F%E8%B7%AF5%E5%8F%B7&amp;city=%E9%87%8D%E5%BA%86&amp;src=chongqing-guide" target="_blank" rel="noreferrer noopener">民生路 5 号</a> · 超 ¥2　·　<span>约 ¥167 / 人</span></div>
+<p><b>家庭亲子三床房</b>，53㎡。两卧床宽 1.51 和 1.2 米，客厅另有 1.51 米固定床。冰箱、洗衣机齐全。</p><div class="terms">14 时入住，12 时退。免押，订单确认后仅 30 分钟内免费取消。</div><button class="web" type="button" data-rent="502" aria-label="把半山半水 · 较场口约 180 米两晚 ¥502 计入预算">按 ¥502 算预算</button></article><div class="ref">2026/12/26 凌晨查携程，三位成人一套两晚。平台标距离可能是直线距离，请用实际楼栋入口做步行导航。</div>
+</section>
+
+<section id="platform" class="page rentals">
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>途家木鸟　11</span></div>
+ <h2>途家看位置，木鸟查日历</h2><p class="lead">途家有小什字近站房源，完整价格需登录。木鸟这三套选完日期均超 ¥500。店名可点开复查。</p>
+
+<h3>途家国内版 · 从小什字站步行</h3><div class="rows">
+<div class="row"><b>约 6 分钟</b><div><b><a href="https://m.tujia.com/detail/57300991.htm" target="_blank" rel="noreferrer noopener">山城小苑 · 观景二室三床房</a></b>　林华环岛名都北门。55㎡ 整套，1.8 米一张、1.5 米两张。押 ¥50，14–24 时入住，12 时退。1/1 18:00 前免费取消。页面仅见 ¥1** / 晚。</div></div>
+
+<div class="row"><b>约 7 分钟</b><div><a href="https://m.tujia.com/detail/92948479.htm" target="_blank" rel="noreferrer noopener">极简二室一厅</a>　林华环岛名都，约 520 米。40㎡，三张榻榻米宽 1.5、1.5、1.2 米。多套随机，押 ¥100。页面仅见 ¥2** / 晚。</div></div>
+
+<div class="row"><b>约 15–19 分</b><div><a href="https://m.tujia.com/detail/78272164.htm" target="_blank" rel="noreferrer noopener">八一街江景 · 景观二室一厅</a>　大唐诺亚，约 1.1 公里。68㎡，两张 1.5 米、一张 1.2 米，多套随机，押 ¥100。页面仅见 ¥1** / 晚。</div></div>
+</div>
+<h3>途家同店的床型也可能不同</h3>
+<p><a href="https://m.tujia.com/detail/48358804.htm" target="_blank" rel="noreferrer noopener">威尔汀</a> 显示 ¥2** / 晚，标一张 1.8 米、两张 1.5 米。<a href="https://m.tujia.com/detail/56480236.htm" target="_blank" rel="noreferrer noopener">马丁的早晨</a> 显示 ¥1** / 晚，三张 1.5 米，与携程床型不同。<a href="https://m.tujia.com/detail/79113775.htm" target="_blank" rel="noreferrer noopener">白象江景两室</a> 显示 ¥1** / 晚，另列沙发床。同店先问是否同一套房，再比较清洁费、加人费和退改政策。</p>
+<h3>木鸟 · 看两晚日历，别把平日价乘二</h3><div class="rows">
+<div class="row"><b>¥566</b><div><b><a href="https://www.muniao.com/room/800649.html" target="_blank" rel="noreferrer noopener">临江大厦 · 6 北欧风</a></b>　1/2 ¥328 ＋ 1/3 ¥238。临江支路 30 号，<a href="https://www.amap.com/place/B00170COL2" target="_blank" rel="noreferrer noopener">小什字 6 口约 460 米</a>。三室三双人床一卫，100㎡，免押。超 ¥66，备选。</div></div>
+
+<div class="row"><b>¥947</b><div><a href="https://www.muniao.com/room/2086495.html" target="_blank" rel="noreferrer noopener">较场口 · 悦享家庭套房</a>　民生路 1 号，两室三床。首页 ¥168 起，选日期后 ¥799 ＋ ¥148。</div></div>
+
+<div class="row"><b>¥966</b><div><a href="https://www.muniao.com/room/2098239.html" target="_blank" rel="noreferrer noopener">小什字 · 金禾丽都三室两卫</a>　三张床。两晚 ¥650 ＋ ¥316。</div></div>
+</div>
+<aside>在途家先核山城小苑。若三人两晚含清洁费不高于 ¥350，且三床都在卧室，优先考虑它去南岸和大剧院。超过 ¥500 就回到较场口的威尔汀。</aside><div class="ref">2026/12/26 凌晨查 2027/1/2–4。途家未登录会隐藏价格尾数，星号代表未展示数字，未计入预算。木鸟按所选日期房费相加，非付款页金额。打开链接后再选日期、3 人、整套。</div>
 </section>
 
 <section id="bath" class="page ">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>汤泉　09</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>汤泉　12</span></div>
  <h2>凌晨进店，先问有没有床</h2><p class="lead">奥体离机场更远，适合把泡汤当体验。凌晨才进店，通票宣传的午餐、晚餐和夜宵都不要预先计作省下的钱。</p>
 
 <h3>真想体验一晚，优先问奥体</h3>
@@ -259,7 +321,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="choose" class="page ">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>选路线　10</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>选路线　13</span></div>
  <h2>三天怎么选</h2><p class="lead">都从较场口出发。只有周日是完整一天，留给最想做的事。</p>
 
 <h3>先选一个节奏，三天都跟着变</h3><div class="chooser web" aria-label="切换三天路线"><button data-option="A" aria-pressed="false" type="button">A 经典夜景</button><button data-option="B" aria-pressed="false" type="button">B 文艺街拍</button><button data-option="C" aria-pressed="false" type="button">C 雨天慢游</button><button data-option="D" aria-pressed="false" type="button">D 武隆一日</button></div><div id="planLabel" class="web" role="status"></div><div class="web"><a href="#day2">从 1 月 2 日开始看</a></div><div class="rows">
@@ -279,7 +341,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="day2" class="page daily">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>1/2　11</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>1/2　14</span></div>
  <h2>周六，先在江边看一场夜色</h2><div class="chooser web" aria-label="切换三天路线"><button data-option="A" aria-pressed="false" type="button">A 经典夜景</button><button data-option="B" aria-pressed="false" type="button">B 文艺街拍</button><button data-option="C" aria-pressed="false" type="button">C 雨天慢游</button><button data-option="D" aria-pressed="false" type="button">D 武隆一日</button></div><p class="lead">凌晨抵达后的第一天，从午饭开始。以下时刻含大致转场余量。</p>
  <div class="rows">
 <div class="row"><b>12:50–13:45</b><div>到较场口放行李，附近吃面。如果到店时房间没好，先寄存，晚上再办入住。</div></div>
@@ -341,7 +403,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="day3" class="page daily">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>1/3　12</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>1/3　15</span></div>
  <h2>周日，把完整一天留给喜欢的事</h2><div class="chooser web" aria-label="切换三天路线"><button data-option="A" aria-pressed="false" type="button">A 经典夜景</button><button data-option="B" aria-pressed="false" type="button">B 文艺街拍</button><button data-option="C" aria-pressed="false" type="button">C 雨天慢游</button><button data-option="D" aria-pressed="false" type="button">D 武隆一日</button></div><p class="lead">市区、街拍、博物馆与武隆四选一，不把几条路线硬塞在同一天。</p>
 
 <article class="route pA">
@@ -405,7 +467,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="day4" class="page daily">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>1/4　13</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>1/4　16</span></div>
  <h2>周一，带着行李去机场之前</h2><div class="chooser web" aria-label="切换三天路线"><button data-option="A" aria-pressed="false" type="button">A 经典夜景</button><button data-option="B" aria-pressed="false" type="button">B 文艺街拍</button><button data-option="C" aria-pressed="false" type="button">C 雨天慢游</button><button data-option="D" aria-pressed="false" type="button">D 武隆一日</button></div><p class="lead">退房后把大件留在酒店，证件和贵重物品随身带。记得前一晚确认行李能寄到傍晚。</p>
 
 <article class="route pA">
@@ -465,7 +527,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="food" class="page ">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>菜单　14</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>菜单　17</span></div>
  <h2>吃饭跟着路线走</h2><p class="lead">人均价取自公开菜单、食客分享或预留额度。当天价格、节假日排队与歇业到店再确认。</p>
 
 <h3>三个人好分着吃的几家店</h3><div class="rows">
@@ -487,7 +549,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="photos" class="page ">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>拍照　15</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>拍照　18</span></div>
  <h2>合照先拍，景点可以少去一个</h2><p class="lead">参考实拍选机位，按营业和天气决定去不去。无人机秀前后的场地管理优先。</p>
 
 <h3>留出三种合照时间</h3><div class="rows">
@@ -506,12 +568,12 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="budget" class="page ">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>算账　16</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>算账　19</span></div>
  <h2>把三个人的账算在一起</h2><p class="lead">默认按普通房、免费接机、城市游估算。机票为示例，留约 10% 机动金，购物另算。</p>
  <div class="bill"><div><b id="each">¥1,694</b> / 人</div><span id="three">三人约 ¥5,082</span></div>
 <div class="web calculator"><label>首夜怎么住<select id="bed">
 <option value="130">麦子 · 接机三床 ¥130</option><option value="111">渝见旅途 · 待领券 ¥111</option><option value="274">艾希连住 · 首晚差价 ¥274</option><option value="294">奥体汤泉 · 含夜费 ¥294 起</option><option value="0">机场休息区或已获批免费住宿</option>
-</select></label><label>后两晚住哪里<select id="town"><option value="272">艾希 · 三床 ¥272</option><option value="428">同程铭锦华 · 三床 ¥428</option><option value="435">携程铭锦华 · 三床 ¥435</option><option value="765">云梦泽 · 三居两卫 ¥765</option><option value="custom">自选房源 · 下方填价格</option></select></label>
+</select></label><label>后两晚住哪里<select id="town"><option value="272">艾希 · 三床 ¥272</option><option value="350">威尔汀 · 两室 ¥350</option><option value="318">马丁的早晨 · 两室 ¥318</option><option value="394">白象江景 · 三室 ¥394</option><option value="354">白象江景 · 两室 ¥354</option><option value="478">梦露苑 · 两室 ¥478</option><option value="437">桉桔 · 雅境 ¥437</option><option value="484">桉桔 · 臻奢 ¥484</option><option value="510">蒲公英 · 寻隐 ¥510</option><option value="502">半山半水 · 家庭 ¥502</option><option value="428">同程铭锦华 · 三床 ¥428</option><option value="435">携程铭锦华 · 三床 ¥435</option><option value="765">云梦泽 · 三居两卫 ¥765</option><option value="custom">自选房源 · 下方填价格</option></select></label>
 <div class="fields"><label>三人机票合计<input id="air" type="number" min="0" max="99999" step="any" inputmode="decimal" value="3450"></label><label>首晚房或浴资合计<input id="first" type="number" min="0" max="99999" step="any" inputmode="decimal" value="130"></label><label>后两晚及额外接驳<input id="city" type="number" min="0" max="99999" step="any" inputmode="decimal" value="272"></label><label>首晚打车合计<input id="ride" type="number" min="0" max="99999" step="any" inputmode="decimal" value="0"></label><label>每人三天餐费<input id="meals" type="number" min="0" max="99999" step="any" inputmode="decimal" value="330"></label><label>每人市内交通<input id="transit" type="number" min="0" max="99999" step="any" inputmode="decimal" value="80"></label><label>每人额外游玩<input id="trip" type="number" min="0" max="99999" step="any" inputmode="decimal" value="0"></label><label>其他全组费用<input id="more" type="number" min="0" max="99999" step="any" inputmode="decimal" value="0"></label></div><div class="ref" id="billHint"></div><button id="reset">重置</button> <button id="send">复制路线和预算</button><div role="status" id="billStatus"></div><textarea hidden id="billBackup" readonly></textarea></div>
 <h3>按 A 线，饭钱和车钱都留出来</h3><div class="rows">
 <div class="row"><b>¥1,150 / 人</b><div>机票先按三人 ¥3,450 估算。在页面手填实际金额，复制时会把预算数字带给同伴。</div></div>
@@ -530,7 +592,7 @@ footer{text-align:center;color:#4d6373;padding:2em 1em 5em;font-size:.89em}
 </section>
 
 <section id="pack" class="page ">
- <div class="folio"><b>重庆　/　元旦三人行</b><span>出发前　17</span></div>
+ <div class="folio"><b>重庆　/　元旦三人行</b><span>出发前　20</span></div>
  <h2>别忘了两次跨日</h2><p class="lead">往返都是落地时跨过午夜，订房、叫车和请假要分清日期。</p>
 
 <h3>去回两段都是春秋，先看行李</h3><div class="rows">
@@ -626,10 +688,21 @@ async function copy(text,notify,box){
 }
 el('share').onclick=()=>copy(shareLink(),'notice','fallback');
 el('send').onclick=()=>copy('重庆三日 · '+plan+' 线，'+planText[plan]+'。预算每人约 '+el('each').textContent+'，'+el('three').textContent+'。\n'+shareLink(true),'billStatus','billBackup');
+el('copyRent').onclick=()=>copy(document.querySelector('link[rel=canonical]').href+'?v=3#rent','rentTip','rentBack');
+document.querySelectorAll('[data-rent]').forEach(button=>button.onclick=()=>{
+ if(el('bed').value==='274'){
+  el('billStatus').textContent='当前是艾希连住三晚。先改首晚住宿，再选择市区民宿，原来的总额暂时保留。';
+ }else{
+  el('town').value=button.dataset.rent;
+  el('town').dispatchEvent(new Event('change'));
+  el('billStatus').textContent='已计入'+el('town').selectedOptions[0].textContent+'。如有额外打车或清洁费用，请填入其他全组费用。';
+ }
+ location.hash='budget';
+});
 el('bed').onchange=sleep;
 el('town').onchange=()=>{if(el('town').value!=='custom')el('city').value=el('town').value;render()};
 el('reset').onclick=()=>{keys.forEach(k=>el(k).value=el(k).defaultValue);el('town').value='272';el('bed').value='130';sleep();switchTo('A');history.replaceState(null,'',location.pathname+'#budget')};
-keys.forEach(k=>el(k).oninput=render);
+keys.forEach(k=>el(k).oninput=()=>{if(k==='city'&&!el('town').disabled)el('town').value='custom';render()});
 document.querySelectorAll('[data-option]').forEach(b=>b.onclick=()=>{
  switchTo(b.dataset.option);
  history.replaceState(null,'',location.pathname+'?p='+plan+location.hash);
