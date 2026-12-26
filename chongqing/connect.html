@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#152945">
+<title>加入同行 · 重庆元旦三人行</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eef2;color:#152945;font:16px/1.6 system-ui,sans-serif}main{margin:12vh auto;padding:26px;background:white;border-top:6px solid #b6431e;max-width:min(88vw,460px)}h1{font-family:"Songti SC",serif;font-size:28px;line-height:1.3;margin:10px 0}b{color:#006370;font-size:15px}p{margin:12px 0 20px}button,a{display:inline-block;padding:10px 15px;border:0;border-radius:6px;background:#006370;color:#fff;font:inherit}a{background:none;color:#006370}button[hidden]{display:none}
+</style>
+<main>
+<b>重庆　/　三人同行</b>
+<h1>正在打开同行邀请</h1>
+<p role="status" id="info">正在检查攻略版本。已保存的身份、离线配图和待传记录都会保留。</p>
+<button hidden id="reload">重试</button><a href="./?v=11#home" id="guide" hidden>先看攻略</a>
+<noscript>请在允许 JavaScript 的系统浏览器中打开邀请。</noscript>
+</main>
+<script>
+(async()=>{
+ const fragment=location.hash.match(/^#join=[0-9a-f]{64}$/)?.[0]||'#team';
+ const home='./?v=11&p=J'+fragment;
+ const enter=()=>location.replace(home);
+ const reload=document.getElementById('reload'),guide=document.getElementById('guide');
+ guide.style.display='none';
+ reload.onclick=()=>location.reload();
+ try{
+  const sw=navigator.serviceWorker;
+  if(!sw||!sw.controller)return enter();
+  const current=()=>new Promise(resolve=>{
+    const c=new MessageChannel(),end=v=>{clearTimeout(t);c.port1.close();resolve(v)};
+    const t=setTimeout(()=>end(false),1200);
+    c.port1.onmessage=e=>end(e.data?.shell&&String(e.data.version).localeCompare('20261226-11',undefined,{numeric:true})>=0);
+    try{sw.controller.postMessage({action:'cq-status'},[c.port2])}catch{end(false)}
+  });
+  if(await current())return enter();
+  const reg=await sw.getRegistration();
+  if(!reg)return enter();
+  const changed=new Promise(resolve=>sw.addEventListener('controllerchange',resolve,{once:true}));
+  const timeout=new Promise((_,reject)=>setTimeout(()=>reject(Error('timeout')),20000));
+  await Promise.race([timeout,reg.update().then(()=>changed)]);
+  if(await current())return enter();
+ }catch{}
+ document.querySelector('h1').textContent='未能更新离线攻略';
+ document.getElementById('info').textContent='请联网后重试，或用手机系统浏览器重新打开原邀请。无需清除缓存。';
+ reload.hidden=false;guide.hidden=false;guide.style.display='';
+})();
+</script>
+</html>

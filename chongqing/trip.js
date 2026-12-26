@@ -2035,16 +2035,20 @@ function statusLabel(){
  if(state.mode==='invalid')return '邀请无效';
  if(state.mode==='checking')return '连接中';
  if(state.mode==='guest')return '公开攻略';
- if(!state.online)return '暂时离线';
+ if(!state.online)return state.errorCode==='missing'?'加密不可用':'暂时离线';
  if(!tripMember(state.me))return '请选择位置';
- return '已同步 · '+state.seats.filter(Boolean).length+'/3 人'
+ return state.seatsKnown?'已同步 · '+state.seats.filter(Boolean).length+'/3 人':'已同步'
 }
 function renderRoom(){
  const me=self(),on=tripMember(me)&&!['blocked','removed'].includes(state.mode);
  const label=statusLabel();by('syncText').textContent=label;by('homeSync').textContent=on?prettyName(me)+' · '+label:state.hasInvite?label:'用邀请加入 · 不用注册';
  const needsSeat=!on&&['vote','favs','ledger'].includes(activeTab);
  let message=needsSeat?'先用三人邀请加入，再投票、收藏或记账。':'';
- if(state.mode==='offline')message=state.canWrite?'已离线，修改暂存本机。回到前台联网后自动重试。':'云端暂时无法连接。请检查网络，或在系统浏览器打开。';
+ if(state.mode==='offline'){
+  message=safe(state.errorText||'尚未连上同步服务，请稍后重试。');
+  if(state.canWrite&&state.localOK&&state.errorCode!=='missing')message+=' 修改暂存本机，联网后自动重试。';
+ }
+ if(state.mode==='checking'&&!on)message='正在确认同行位置…';
  if(state.mode==='invalid')message='请检查完整邀请链接，普通分享链接不含同行权限。';
  if(state.mode==='blocked'||state.mode==='removed')message='该位置已失效或本地数据异常，暂时只读。请先保留待传内容，再恢复身份。';
  if(!state.localOK)message+=' 当前浏览器不能持久保存，请先记下恢复码。';
@@ -2052,14 +2056,22 @@ function renderRoom(){
  banner.innerHTML=message+(needsSeat?'<button data-hub="room" class="tb-text">去同行页</button>':'')+(state.mode==='offline'?'<button data-sync-now class="tb-text">重新连接</button>':'')+
  (state.discardable?'<button id="backupDraft" class="tb-text">导出待传记录</button>':'')+
  (['removed','blocked'].includes(state.mode)?'<button id="abandon" class="tb-text">清除本机并退出</button>':'');
- by('visitorIntro').hidden=on||['checking','choose','removed','blocked'].includes(state.mode);
- by('memberForm').hidden=on||!['choose','offline'].includes(state.mode)||!state.hasInvite;
+ by('visitorIntro').hidden=on||!['guest','invalid'].includes(state.mode);
+ const form=by('memberForm'),choosing=state.mode==='choose'&&state.seatsKnown;
+ form.hidden=on||!state.hasInvite||!['choose','offline','checking'].includes(state.mode);
+ // Keep the original invitation available before the first status response, even if offline.
+ for(const child of form.children){
+  if(!child.contains(by('beforeJoinCopy')))child.hidden=!choosing;
+ }
  by('memberTools').hidden=!on;
- const roster=JSON.stringify([state.seats,me,names(),seatPick,state.pendingSeat,state.mode]);
+ const roster=JSON.stringify([state.seatsKnown,state.seats,me,names(),seatPick,state.pendingSeat,state.mode]);
  if(roster!==lastRoster){
   lastRoster=roster;
-  by('crewRoster').innerHTML='<div class="tb-roster">'+travelers.map(i=>'<div class="tb-person" data-n="'+i+'"><span class="tb-initial">'+badges[i]+'</span><strong>'+safe(state.seats[i]?(on?prettyName(i):'已占用'):heroNames[i])+'</strong><small>'+ (me===i?'我在这里':state.seats[i]?'已加入':'空位')+'</small></div>').join('')+'</div>';
-  if(!on){
+  by('crewRoster').innerHTML=!state.seatsKnown?'':'<div class="tb-roster">'+travelers.map(i=>'<div class="tb-person" data-n="'+i+'"><span class="tb-initial">'+badges[i]+'</span><strong>'+safe(state.seats[i]?(on?prettyName(i):'已占用'):heroNames[i])+'</strong><small>'+ (me===i?'我在这里':state.seats[i]?'已加入':'空位')+'</small></div>').join('')+'</div>';
+  if(!choosing){
+   by('seatPicks').textContent='';
+   by('takeSeat').disabled=true;
+  }else{
    if(tripMember(state.pendingSeat))seatPick=state.pendingSeat;
    if(!tripMember(seatPick)||(state.seats[seatPick]&&state.pendingSeat!==seatPick))seatPick=travelers.find(i=>!state.seats[i])??null;
    by('seatPicks').innerHTML=travelers.map(i=>'<button type="button" data-seat="'+i+'" aria-pressed="'+(i===seatPick)+'"'+(state.seats[i]&&state.pendingSeat!==i?' disabled':'')+'>'+ (state.pendingSeat===i?'重试 ':state.seats[i]?'已占 ':'选 ')+(i+1)+' 号</button>').join('');
@@ -2124,7 +2136,7 @@ async function toggleFav(id){
  toast(next?'已加入我的收藏。':'已取消收藏。')
 }
 async function claim(restore){
- if(busy)return;
+ if(busy||!state.seatsKnown||state.mode!=='choose')return;
  const i=restore?Number(by('oldSeat').value):seatPick;
  const c=restore?by('recoverValue').value.trim():'';
  if(restore&&!c)return explain('请先输入个人恢复码。');
@@ -2181,7 +2193,7 @@ async function handle(b){
   case 'moreVotes':limit+=12;renderVotes();break;
   case 'goNow':manualDay=null;renderDay();break;
   case 'beforeJoinCopy':if(state.hasInvite)await copy(room.invite(),'crewMessage','crewFallback');break;
-  case 'inviteCrew':if(state.canWrite)await copy(room.invite(),'crewMessage','crewFallback');break;
+  case 'inviteCrew':if(state.hasInvite&&room.invite())await copy(room.invite(),'crewMessage','crewFallback');break;
   case 'copyRecovery':{
    if(!tripMember(self()))return;
    try{await navigator.clipboard.writeText(room.getCode());by('crewMessage').textContent='已复制个人恢复码，请单独保存，不要发到群里。';toast('恢复码已复制，请私下保存。')}

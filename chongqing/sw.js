@@ -1,5 +1,5 @@
 // Bump VERSION when deploying a new edition. Paths are relative to chongqing/.
-const VERSION = '20261226-10';
+const VERSION = '20261226-11';
 const EXTRA_SHELL = [
   './aa.js', './aa.css', './trip.js', './trip.css', './sync.js', './geo.js',
   './leaflet.js', './leaflet.css', './tripmap.js','./tripmap.css'
@@ -100,7 +100,7 @@ const media = new Set([
 ].map(absolute));
 function safeRequest(url) {
   return new Request(url, {
-    cache: 'no-cache', credentials: 'omit', mode: 'same-origin',
+    cache: 'reload', credentials: 'omit', mode: 'same-origin',
     redirect: 'error', referrerPolicy: 'no-referrer'
   });
 }
