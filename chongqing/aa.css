@@ -1,0 +1,73 @@
+.cq-aa{--aa-ink:#172944;--aa-teal:#0c6069;--aa-warm:#a5381c;--aa-line:#d8e3e8;--aa-soft:#ecf5f4;--aa-muted:#526779;color:var(--aa-ink);font:inherit;font-variant-numeric:tabular-nums;line-height:1.6;overflow-wrap:anywhere;container-type:inline-size;min-width:0}
+.cq-aa *{box-sizing:border-box;min-width:0}
+.cq-aa [hidden]{display:none!important}
+.cq-aa button{min-height:42px;cursor:pointer;padding:.53em .8em;color:white;background:var(--aa-teal);font:inherit;font-size:.9em;line-height:1.4;display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:7px;font-weight:650;white-space:normal;touch-action:manipulation}
+.cq-aa button:disabled{opacity:.5;cursor:wait}
+.cq-aa :is(button,input,textarea,select):focus-visible,.cq-aa .aa-chips input:focus-visible+span{outline:3px solid #e59650;outline-offset:2px}
+.cq-aa .aa-ticket{display:flex;align-items:center;justify-content:space-between;gap:.65em;padding:1.25em;color:#fff;background:linear-gradient(115deg,#152841 38%,#144758);border-radius:10px}
+.cq-aa .aa-ticket>div>div{font-size:.9em;color:#d6e6ee}
+.cq-aa .aa-ticket strong{font-size:clamp(1.52em,6.8cqw,2.1em);font-weight:750;color:#ffcd80;line-height:1.3;display:block}
+.cq-aa .aa-ticket button{background:#ffcf8e;color:#152944;flex:none;font-weight:750;font-size:.98em;min-height:46px}
+.cq-aa .aa-muted,.cq-aa .aa-item small{color:var(--aa-muted);font-size:.84em}
+.cq-aa .aa-muted{margin:.63em 0}
+.cq-aa [data-aa=status]{font-size:.9em;color:var(--aa-teal);margin-bottom:.55em}
+.cq-aa [data-aa=error],.cq-aa .aa-warning{font-size:.9em;color:#9a311e;background:#fff3e5;padding:.5em .76em;margin:.55em 0;border-left:3px solid #d48335}
+.cq-aa [data-aa=error]:empty,.cq-aa [data-aa=status]:empty{display:none}
+.cq-aa .aa-entry{margin:1em 0;padding:.4em 1.1em 1.12em;background:#f1f6f8;border:1px solid #d8e5e9;border-radius:10px;scroll-margin-top:60px}
+.cq-aa .aa-entry>[data-aa=save]{margin-top:.64em;width:100%;min-height:46px;font-size:1em}
+.cq-aa .aa-line{display:flex;justify-content:space-between;align-items:center;gap:.6em}
+.cq-aa .aa-sub{margin:1.1em 0 .4em;min-height:38px}
+.cq-aa .aa-sub>b{font-size:1.1em;font-weight:750}
+.cq-aa .aa-fields{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:.6em}
+.cq-aa .aa-entry label,.cq-aa .aa-entry legend{display:block;color:#254459;margin:0;font-size:.93em}
+.cq-aa .aa-entry :is(input:not([type=radio],[type=checkbox]),select),.cq-aa textarea{display:block;margin:.26em 0 .75em;font:inherit;font-size:16px;line-height:1.38;color:#152944;background:#fff;min-height:44px;border:1px solid #acbec9;padding:.56em .66em;width:100%;border-radius:7px;box-shadow:none;max-width:100%}
+.cq-aa .aa-entry input[type=date]{-webkit-appearance:none;appearance:none}
+.cq-aa .aa-entry input[name=amount]{font-size:1.27em;font-weight:700}
+.cq-aa .aa-entry label:has(input[type=date]):only-child{grid-column:1/-1}
+.cq-aa fieldset{border:0;padding:0;margin:0 0 .65em;min-inline-size:0}
+.cq-aa legend{padding:0}
+.cq-aa .aa-chips,.cq-aa .aa-tabs{display:grid;gap:.42em;margin-top:.3em;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cq-aa .aa-chips label{position:relative;cursor:pointer}
+.cq-aa .aa-chips label input{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0}
+.cq-aa .aa-chips label span,.cq-aa .aa-tabs button{padding:.43em .3em;color:var(--aa-ink);line-height:1.4;display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #a6bcc5;background:white;border-radius:7px;text-align:center;overflow-wrap:anywhere;height:100%;font-weight:600}
+.cq-aa .aa-chips :checked+span,.cq-aa .aa-tabs [aria-pressed=true]{color:white;background:var(--aa-teal);border-color:var(--aa-teal)}
+.cq-aa .aa-chips :checked+span::before{content:'✓';font-size:.9em;margin-right:.2em}
+.cq-aa .aa-tabs{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:.5em}
+.cq-aa .aa-split{margin:.65em 0 .85em;color:#0b5159;font-size:.9em;line-height:1.6}
+.cq-aa .aa-stat{display:grid;align-items:center;grid-template-columns:1.05fr 1.08fr 1.08fr 1.36fr;text-align:right;gap:.28em;padding:.76em .44em;border-bottom:1px solid var(--aa-line);font-size:.91em}
+.cq-aa .aa-stat>:first-child{text-align:left}
+.cq-aa .aa-head{font-weight:600;color:var(--aa-muted);padding-top:.52em;padding-bottom:.52em;background:#f1f5f7}
+.cq-aa .aa-owe,.cq-aa .aa-link.aa-owe{color:var(--aa-warm)}
+.cq-aa .aa-receive{color:var(--aa-teal)}
+.cq-aa .aa-zero{color:var(--aa-muted);font-weight:500}
+.cq-aa .aa-balanced,.cq-aa .aa-transfer{background:#e9f4f2;border-radius:8px;margin:.4em 0;padding:.82em .98em;color:#134f58;font-size:.95em}
+.cq-aa .aa-transfer{display:flex;align-items:center;gap:.6em;flex-wrap:wrap;padding:.59em .83em}
+.cq-aa .aa-transfer>span{flex:1 1 7.2em}
+.cq-aa .aa-transfer>b{font-size:1.1em}
+.cq-aa .aa-alt{padding:.35em .68em}
+.cq-aa .aa-link{background:transparent;color:var(--aa-teal);padding:.36em 0 .36em .6em;min-height:38px}
+.cq-aa .aa-item{padding:.9em 0 .56em;border-bottom:1px solid var(--aa-line)}
+.cq-aa .aa-item .aa-line:first-child{align-items:baseline}
+.cq-aa .aa-item b:last-child,.cq-aa .aa-edit{flex:none}
+.cq-aa .aa-part{margin:.54em 0 .15em;color:#30495e;font-size:.88em}
+.cq-aa .aa-tag{display:inline-block;background:#fbecda;color:#873d12;border-radius:4px;margin-right:.5em;padding:.22em .54em;font-size:.8em}
+.cq-aa .aa-tpay{background:var(--aa-soft);color:#116059}
+.cq-aa .aa-edit{display:flex;gap:.45em}
+.cq-aa details{font-size:.9em;margin-top:1em;padding:.8em 1em;background:#f0f5f7;border-radius:8px}
+.cq-aa summary{cursor:pointer;font-weight:650;color:var(--aa-teal)}
+.cq-aa details p{margin-top:.68em}
+@container (max-width:410px){
+ .cq-aa .aa-ticket{padding:1em .9em}
+ .cq-aa .aa-stat{font-size:.85em;padding-inline:.24em;grid-template-columns:.84fr 1fr 1fr 1.29fr}
+ .cq-aa .aa-entry{padding:.45em .76em 1em}
+ .cq-aa .aa-transfer{font-size:.89em}
+ .cq-aa .aa-transfer>span{flex-basis:6.2em}
+ .cq-aa .aa-tabs button{font-size:.85em}
+}
+@container (max-width:320px){
+ .cq-aa .aa-ticket{flex-wrap:wrap}
+ .cq-aa .aa-fields{grid-template-columns:1fr}
+ .cq-aa .aa-stat{grid-template-columns:.8fr 1.05fr 1.05fr 1.25fr;font-size:.78em}
+ .cq-aa .aa-entry label{font-size:.88em}
+ .cq-aa .aa-transfer{padding:.45em .7em}
+}

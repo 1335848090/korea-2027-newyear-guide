@@ -1,0 +1,24 @@
+#cqInstallDialog{padding:0;border:0;border-radius:15px;width:min(94vw,445px);max-height:89vh;max-height:89dvh;overflow:auto;overscroll-behavior:contain;color:#162943;background:#fff;line-height:1.65;text-align:left}
+#cqInstallDialog::backdrop{background:rgba(8,24,42,.76)}
+#cqInstallDialog .cqiBar{position:sticky;top:0;display:flex;gap:12px;align-items:center;background:#152945;color:white;padding:14px 16px;z-index:1}
+#cqInstallDialog .cqiBar img{border-radius:11px;border:1px solid #ffffff42;flex:none}
+#cqInstallDialog .cqiBar strong{font-weight:700;display:block;font-size:1.05em}
+#cqInstallDialog .cqiBar small{font-size:.8em;display:block;color:#ffd498}
+#cqInstallDialog button{font-size:.91em;background:#0c6069;color:#fff;border:0;min-height:42px;padding:.52em .95em;border-radius:7px;cursor:pointer}
+#cqInstallDialog button:disabled{opacity:.72;cursor:default}
+#cqInstallDialog button.cqiClose{background:#ffffff1f;color:white;margin-left:auto;padding:0;font-size:1.5em;min-width:41px;line-height:1}
+#cqInstallDialog .cqiBody{padding:2px 20px 19px}
+#cqInstallDialog h3{font-size:1.06em;margin:14px 0 6px;color:#a6381d;line-height:1.5}
+#cqInstallDialog p{margin:.45em 0;font-size:.92em}
+#cqInstallDialog .cqiNote{font-size:.82em;line-height:1.5;color:#4c6273;margin:.8em 0 0}
+#cqInstallDialog .cqiBanner{background:#fff2dd;color:#7f361b;border-left:3px solid #c95b30;padding:.65em .85em;margin:.8em 0}
+#cqInstallDialog .cqiSplit{margin-top:1em;border-top:1px solid #d7e2e9}
+#cqInstallDialog .cqiInfo{font-size:.86em;color:#125760}
+#cqInstallDialog [hidden]{display:none!important}
+#cqInstallDialog progress{accent-color:#0c6069;height:.65em;display:block;width:100%;margin:.7em 0}
+#cqInstallDialog .cqiDocs{display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-weight:600;font-size:.87em;margin-top:.75em}
+#cqInstallDialog .cqiDocs a{color:#0c6069}
+@media print{#cqInstallDialog,[data-install]{display:none!important}}
+
+@media screen{#cqiUpdate{position:fixed;z-index:15;bottom:max(.9em,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#152945;color:white;box-shadow:0 5px 18px #0c243947;max-width:calc(100vw - 24px);padding:.7em 1em;font-size:.91em;width:max-content;border-radius:8px}}
+@media print{#cqiUpdate{display:none}}

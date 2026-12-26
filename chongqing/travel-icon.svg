@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>重庆三人行 · 两江一桥</title>
+<defs>
+ <linearGradient id="evening" x2="0" y2="1">
+  <stop stop-color="#101e39"/><stop offset=".67" stop-color="#254a62"/><stop offset="1" stop-color="#137885"/>
+ </linearGradient>
+ <linearGradient id="gold" x2="0" y2="1">
+  <stop stop-color="#ffe395"/><stop offset="1" stop-color="#ffa852"/>
+ </linearGradient>
+</defs>
+<path fill="url(#evening)" d="M0 0H512V512H0Z"/>
+<circle cx="337" cy="174" r="83" fill="url(#gold)"/>
+<path d="M91 132h32m-16-16v32m305-63h18m-9-9v18M276 67h10m-5-5v10" stroke="#fff0bf" stroke-width="7" stroke-linecap="round"/>
+<path fill="#34586b" d="M0 245l55-15v-27h43v45h50v-21l64-4v38h41v-39h16v-30h24v39h17v-18h9v-31h26v29h7v14h35v-30h16v-25h34v64h35v-32h34v-19h26v155H0Z"/>
+<path d="M0 292l90-15v22h147v-45h60v16h38v-21h39v-17h50v-19h34v48l54 18v81H0Z" fill="#17354e"/>
+<g fill="#f3d388">
+ <path d="M366 234h7v8h-7zm43-39h8v9h-8zm16 0h7v9h-7zm-16 16h8v9h-8zm-77-13h7v8h-7zm65 55h13v7h-13zm-42 14h13v7h-13zm80-32h13v7h-13zM296 279h13v7h-13z"/>
+</g>
+<path d="M0 355Q104 314 200 337T512 330V512H0Z" fill="#0a6570"/>
+<path d="M0 399Q133 366 270 388T512 380V512H0Z" fill="#124054"/>
+<path d="M0 456Q105 409 278 429T512 419V512H0Z" fill="#152945"/>
+<g fill="none" stroke="#ffb161" stroke-width="7" stroke-linecap="round">
+ <path d="M14 312L194 116l303 136M72 309l121-182 229 135M124 297l69-156 149 130M151 291l43-129 84 114"/>
+</g>
+<path d="M123 364l48-172 5-104 42-5 16 97 65 169-32 5-54-134-40 4-20 138Z" fill="#de5332"/>
+<path d="M123 364l48-172 5-104 18-2-6 110-41 167Z" fill="#ff8c48"/>
+<path d="M203 87l15-4 16 97 65 169-13 2-65-167Z" fill="#ff7243"/>
+<path d="M0 305l512-65v29L0 342Z" fill="#e54c2c"/>
+<path d="M-3 302l517-66" stroke="#ffe1a2" stroke-width="10"/>
+<path d="M0 344l512-75" stroke="#ff9261" stroke-width="7"/>
+<path d="M0 316l512-68" stroke="#812e25" stroke-width="8" stroke-dasharray="8 10"/>
+<g stroke-linecap="round" fill="none">
+ <path d="M318 340h87m-76 22h45m-65 24h21m21-74h17" stroke="#ffc46b" stroke-width="10"/>
+ <path d="M80 393h90m-38-15h23m18 34h45m33-47h30m-18 38h15m71 16h27m52-66h37" stroke="#41a8ac" stroke-width="9"/>
+</g>
+</svg>
